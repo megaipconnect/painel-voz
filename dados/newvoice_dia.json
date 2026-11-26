@@ -158,15 +158,15 @@
 "rota": "New Voice",
 "id": "nv",
 "conta": "26306",
-"atendidas": 1195,
-"minutos": 597.5,
-"custo": 32.86
+"atendidas": 2411,
+"minutos": 1205.8,
+"custo": 66.31
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-11-26T14:55:00-03:00"
+"value": "2026-11-26T17:12:16-03:00"
 }
 ]
 }
