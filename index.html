@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="600">
+<title>Custos das rotas de voz — Mega IP Connect</title>
+<style>
+  :root { color-scheme: dark; --bg: #151515; --panel: #212121; --fg: #ecebe7; --muted: #a3a29d; --line: #363634; --c0: #6b9cf0; --c1: #f0a45a; --c2: #b08ef0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 28px 20px 40px; display: flex; flex-direction: column; gap: 22px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 32px; margin: 0 0 8px; }
+  .lede { font-size: 19px; line-height: 1.45; margin: 0 0 6px; max-width: 62ch; }
+  .lede b { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .sub { color: var(--muted); font-size: 13px; margin: 0; max-width: 75ch; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .top { display: flex; align-items: center; gap: 8px; }
+  .top h2 { font-size: 18px; font-weight: 600; margin: 0; }
+  .pill { margin-left: auto; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; }
+  .sw { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+  .s0 { background: var(--c0); } .s1 { background: var(--c1); } .s2 { background: var(--c2); }
+  .nota { font-size: 12px; color: var(--muted); margin: 0; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 22px; row-gap: 6px; align-items: baseline; margin-top: 4px; }
+  .grid > span { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .grid > .lab { text-align: left; color: var(--muted); font-size: 13px; white-space: normal; }
+  .grid > .col { font-size: 12px; color: var(--muted); padding-bottom: 2px; border-bottom: 1px solid var(--line); }
+  .grid > .custo { font-family: Georgia, "Times New Roman", serif; font-size: 26px; }
+  footer { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Custos das rotas de voz</h1>
+    <p class="lede"><span class="dia-frase">Em 26/11</span>, as três rotas somam <b>R$ 33,14</b>; em novembro de 2026, <b>R$ 888,69</b>.</p>
+    <p class="sub">TIP e DirectCall: custo estimado pelas tarifas dos contratos, com o tempo de cada ligação lido no QuickSIP. New Voice: valor cobrado no portal da operadora.</p>
+  </header>
+  <section class="cards">
+<article class="card">
+  <div class="top"><span class="sw s0"></span><h2>TIP</h2><span class="pill">principal</span></div>
+  <p class="nota">Linha 47831903. Tarifada desde 26/11/2026, às 14:12; antes era ilimitada.</p>
+  <div class="grid"><span></span><span class="col dia">26/11</span><span class="col">No mês</span><span class="lab">Custo</span><span class="v custo">R$ 0,13</span><span class="v custo">R$ 0,13</span><span class="lab">Ligações</span><span class="v ">10</span><span class="v ">1.351</span><span class="lab">Atendidas</span><span class="v ">3</span><span class="v ">337</span><span class="lab">Minutos cobrados</span><span class="v ">2,5</span><span class="v ">401,1</span></div>
+</article><article class="card">
+  <div class="top"><span class="sw s1"></span><h2>DirectCall</h2><span class="pill">reserva</span></div>
+  <p class="nota">Só entra quando a TIP recusa a ligação. Reserva desde 26/11/2026, às 10:29.</p>
+  <div class="grid"><span></span><span class="col dia">26/11</span><span class="col">No mês</span><span class="lab">Custo</span><span class="v custo">R$ 0,15</span><span class="v custo">R$ 0,15</span><span class="lab">Ligações</span><span class="v ">10</span><span class="v ">10</span><span class="lab">Atendidas</span><span class="v ">1</span><span class="v ">1</span><span class="lab">Minutos cobrados</span><span class="v ">0,5</span><span class="v ">0,5</span></div>
+</article><article class="card">
+  <div class="top"><span class="sw s2"></span><h2>New Voice</h2><span class="pill">discador</span></div>
+  <p class="nota">Contas 26258 e 26306. Só as ligações atendidas são cobradas.</p>
+  <div class="grid"><span></span><span class="col dia">26/11</span><span class="col">No mês</span><span class="lab">Custo</span><span class="v custo">R$ 32,86</span><span class="v custo">R$ 888,41</span><span class="lab">Atendidas</span><span class="v ">1.195</span><span class="v ">33.765</span><span class="lab">Minutos cobrados</span><span class="v ">597,5</span><span class="v ">16.885,0</span></div>
+</article>
+  </section>
+  <footer>QuickSIP lido em 26/11 às 14:58 · New Voice lida em 26/11 às 14:55 · Atualizado de segunda a sábado, por volta das 9h, 11h, 13h, 15h e 17h. A página recarrega sozinha a cada 10 minutos.</footer>
+</main>
+<script>
+  (function () {
+    var dia = "2026-11-26";
+    var hojeSP = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    if (dia === hojeSP) {
+      document.querySelectorAll(".dia-frase").forEach(function (e) { e.textContent = "Hoje, 26/11"; });
+      document.querySelectorAll(".col.dia").forEach(function (e) { e.textContent = "Hoje, 26/11"; });
+    }
+  })();
+</script>
+</body>
+</html>
