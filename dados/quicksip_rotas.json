@@ -202,7 +202,7 @@
 "data": "2026-11-26",
 "rota": "DirectCall",
 "id": "dc",
-"ligacoes": 11,
+"ligacoes": 12,
 "atendidas": 2,
 "minutos": 13.4,
 "custo": 4.11
@@ -211,16 +211,34 @@
 "data": "2026-11-26",
 "rota": "TIP",
 "id": "tip",
-"ligacoes": 22,
-"atendidas": 6,
-"minutos": 4.4,
-"custo": 0.3
+"ligacoes": 23,
+"atendidas": 7,
+"minutos": 4.9,
+"custo": 0.34
+},
+{
+"data": "2026-11-27",
+"rota": "DirectCall",
+"id": "dc",
+"ligacoes": 0,
+"atendidas": 0,
+"minutos": 0,
+"custo": 0
+},
+{
+"data": "2026-11-27",
+"rota": "TIP",
+"id": "tip",
+"ligacoes": 2,
+"atendidas": 1,
+"minutos": 4.2,
+"custo": 0.38
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-11-26T18:00:00-03:00"
+"value": "2026-11-27T08:30:01-03:00"
 }
 ]
 }
