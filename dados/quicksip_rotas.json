@@ -22,7 +22,7 @@
 "data": "2026-12-03",
 "rota": "DirectCall",
 "id": "dc",
-"ligacoes": 12,
+"ligacoes": 17,
 "atendidas": 0,
 "minutos": 0.0,
 "custo": 0.0
@@ -31,16 +31,16 @@
 "data": "2026-12-03",
 "rota": "TIP",
 "id": "tip",
-"ligacoes": 38,
-"atendidas": 22,
-"minutos": 28.3,
-"custo": 2.55
+"ligacoes": 48,
+"atendidas": 24,
+"minutos": 29.3,
+"custo": 2.64
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-03T17:00:00-03:00"
+"value": "2026-12-03T17:30:00-03:00"
 }
 ]
 }
