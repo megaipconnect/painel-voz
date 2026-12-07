@@ -5,9 +5,18 @@
 "rota": "New Voice",
 "id": "nv",
 "conta": "26306",
-"atendidas": 111,
-"minutos": 55.5,
-"custo": 3.05
+"atendidas": 1986,
+"minutos": 994.2,
+"custo": 54.68
+},
+{
+"data": "2026-12-02",
+"rota": "New Voice",
+"id": "nv",
+"conta": "26306",
+"atendidas": 1810,
+"minutos": 905.3,
+"custo": 49.79
 },
 {
 "data": "2026-12-03",
@@ -37,6 +46,15 @@
 "custo": 0
 },
 {
+"data": "2026-12-06",
+"rota": "New Voice",
+"id": "nv",
+"conta": "26306",
+"atendidas": 0,
+"minutos": 0.0,
+"custo": 0
+},
+{
 "data": "2026-12-07",
 "rota": "New Voice",
 "id": "nv",
@@ -49,7 +67,7 @@
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-07T17:36:27-03:00"
+"value": "2026-12-07T17:39:49-03:00"
 }
 ]
 }
