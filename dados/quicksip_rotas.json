@@ -139,7 +139,7 @@
 "data": "2026-12-08",
 "rota": "TIP",
 "id": "tip",
-"ligacoes": 5,
+"ligacoes": 7,
 "atendidas": 3,
 "minutos": 2.0,
 "custo": 0.18
@@ -148,7 +148,7 @@
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-08T11:00:00-03:00"
+"value": "2026-12-08T11:30:00-03:00"
 }
 ]
 }
