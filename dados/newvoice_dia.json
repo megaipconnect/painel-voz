@@ -80,12 +80,21 @@
 "atendidas": 352,
 "minutos": 176.0,
 "custo": 9.68
+},
+{
+"data": "2026-12-10",
+"rota": "New Voice",
+"id": "nv",
+"conta": "26306",
+"atendidas": 0,
+"minutos": 0.0,
+"custo": 0
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-09T18:00:00-03:00"
+"value": "2026-12-10T10:30:01-03:00"
 }
 ]
 }
