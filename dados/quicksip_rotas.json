@@ -217,6 +217,24 @@
 "custo": 0.22
 },
 {
+"data": "2026-12-13",
+"rota": "DirectCall",
+"id": "dc",
+"ligacoes": 0,
+"atendidas": 0,
+"minutos": 0,
+"custo": 0
+},
+{
+"data": "2026-12-13",
+"rota": "TIP",
+"id": "tip",
+"ligacoes": 28,
+"atendidas": 11,
+"minutos": 6.7,
+"custo": 0.6
+},
+{
 "data": "2026-12-14",
 "rota": "DirectCall",
 "id": "dc",
@@ -229,10 +247,10 @@
 "data": "2026-12-14",
 "rota": "TIP",
 "id": "tip",
-"ligacoes": 81,
-"atendidas": 23,
-"minutos": 30.2,
-"custo": 2.72
+"ligacoes": 82,
+"atendidas": 24,
+"minutos": 31.1,
+"custo": 2.75
 },
 {
 "data": "2026-12-15",
@@ -251,12 +269,30 @@
 "atendidas": 16,
 "minutos": 21.2,
 "custo": 1.91
+},
+{
+"data": "2026-12-16",
+"rota": "DirectCall",
+"id": "dc",
+"ligacoes": 0,
+"atendidas": 0,
+"minutos": 0,
+"custo": 0
+},
+{
+"data": "2026-12-16",
+"rota": "TIP",
+"id": "tip",
+"ligacoes": 0,
+"atendidas": 0,
+"minutos": 0,
+"custo": 0
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-15T19:03:13-03:00"
+"value": "2026-12-16T08:00:01-03:00"
 }
 ]
 }
