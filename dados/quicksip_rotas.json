@@ -373,16 +373,16 @@
 "data": "2026-12-21",
 "rota": "TIP",
 "id": "tip",
-"ligacoes": 31,
-"atendidas": 13,
-"minutos": 23.6,
-"custo": 2.09
+"ligacoes": 39,
+"atendidas": 18,
+"minutos": 27.8,
+"custo": 2.47
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-21T15:30:01-03:00"
+"value": "2026-12-21T16:00:01-03:00"
 }
 ]
 }
