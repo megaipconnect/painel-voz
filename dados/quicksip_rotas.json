@@ -382,16 +382,16 @@
 "data": "2026-12-22",
 "rota": "DirectCall",
 "id": "dc",
-"ligacoes": 0,
+"ligacoes": 14,
 "atendidas": 0,
-"minutos": 0,
-"custo": 0
+"minutos": 0.0,
+"custo": 0.0
 },
 {
 "data": "2026-12-22",
 "rota": "TIP",
 "id": "tip",
-"ligacoes": 44,
+"ligacoes": 31,
 "atendidas": 11,
 "minutos": 14.7,
 "custo": 1.11
