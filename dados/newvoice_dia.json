@@ -206,12 +206,21 @@
 "atendidas": 0,
 "minutos": 0.0,
 "custo": 0
+},
+{
+"data": "2026-12-24",
+"rota": "New Voice",
+"id": "nv",
+"conta": "26306",
+"atendidas": 0,
+"minutos": 0.0,
+"custo": 0
 }
 ],
 "meta": [
 {
 "label": "Atualizado",
-"value": "2026-12-23T18:00:00-03:00"
+"value": "2026-12-24T08:00:00-03:00"
 }
 ]
 }
